@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .fun-text {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-top: 100px;
+            animation: funAnimation 2s infinite;
+        }
+
+        @keyframes funAnimation {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                color: #ff6b6b;
+                text-shadow: 0 0 5px #fff;
+            }
+            25% {
+                transform: translateY(-20px) rotate(5deg);
+                color: #4ecdc4;
+                text-shadow: 0 0 15px #4ecdc4;
+            }
+            50% {
+                transform: translateY(0) rotate(0deg);
+                color: #ffd166;
+                text-shadow: 0 0 10px #ffd166;
+            }
+            75% {
+                transform: translateY(20px) rotate(-5deg);
+                color: #06d6a0;
+                text-shadow: 0 0 15px #06d6a0;
+            }
+            100% {
+                transform: translateY(0) rotate(0deg);
+                color: #118ab2;
+                text-shadow: 0 0 5px #fff;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1 class="fun-text">乐子乐子，出来喝奶茶吗？</h1>
+</body>
+</html>
